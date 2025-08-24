@@ -40,14 +40,16 @@ export const Navigation = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <BookOpen className="w-5 h-5 text-primary-foreground" />
-            </div>
-            <span className="text-xl font-bold text-foreground">Tech Online</span>
-          </Link>
+          <div className="flex items-center">
+            <Link to="/" className="flex items-center space-x-2">
+              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                <BookOpen className="w-5 h-5 text-primary-foreground" />
+              </div>
+              <span className="text-xl font-bold text-foreground">Tech Online</span>
+            </Link>
+          </div>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Navigation - Centered */}
           <div className="hidden md:flex items-center space-x-8">
             {navigationItems.map((item) => (
               <Link
@@ -60,17 +62,17 @@ export const Navigation = () => {
             ))}
           </div>
 
-          {/* Search Bar */}
-          <div className="hidden lg:flex items-center space-x-2 flex-1 max-w-md mx-8">
-            <div className="relative flex-1">
+          {/* Right Side - Search & Actions */}
+          <div className="flex items-center space-x-4">
+            {/* Search Bar */}
+            <div className="hidden lg:flex relative">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
                 type="text"
                 placeholder="Search courses..."
-                className="pl-10 bg-secondary/50 border-0 focus:bg-background"
+                className="w-64 pl-10 bg-secondary/50 border-0 focus:bg-background"
               />
             </div>
-          </div>
 
           {/* Right Side Actions */}
           <div className="flex items-center space-x-2">
@@ -169,6 +171,8 @@ export const Navigation = () => {
                 </Button>
               </div>
             )}
+
+           </div>
 
             {/* Mobile Menu Button */}
             <Button
