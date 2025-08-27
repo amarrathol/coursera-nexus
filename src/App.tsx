@@ -17,6 +17,11 @@ import Contact from "./pages/Contact";
 import Blogs from "./pages/Blogs";
 import BlogDetails from "./pages/BlogDetails";
 import MyCourses from "./pages/MyCourses";
+import Orders from "./pages/Orders";
+import Wishlist from "./pages/Wishlist";
+import Settings from "./pages/Settings";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -42,6 +47,11 @@ const App = () => (
               <Route path="/register" element={<Register />} />
               <Route path="/cart" element={<Cart />} />
               <Route path="/my-courses" element={<MyCourses />} />
+              <Route path="/orders" element={<Orders />} />
+              <Route path="/wishlist" element={<Wishlist />} />
+              <Route path="/settings" element={<Settings />} />
+              <Route path="/terms" element={<Terms />} />
+              <Route path="/privacy" element={<Privacy />} />
               <Route path="/admin-dashboard" element={<Dashboard role="admin" />} />
               <Route path="/instructor-dashboard" element={<Dashboard role="instructor" />} />
               <Route path="/student-dashboard" element={<Dashboard role="student" />} />

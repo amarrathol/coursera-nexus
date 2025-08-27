@@ -50,7 +50,7 @@ export const Navigation = () => {
           </div>
 
           {/* Desktop Navigation - Centered */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center justify-center space-x-8 flex-1">
             {navigationItems.map((item) => (
               <Link
                 key={item.name}
